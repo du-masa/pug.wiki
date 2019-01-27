@@ -400,7 +400,7 @@ include mixin/_list.pug
 </ul>
 ```
 
-#課題
+# 課題
 
 下記2つのHTMLをpugを使って作ってください。
 
