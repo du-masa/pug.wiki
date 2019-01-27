@@ -407,7 +407,6 @@ include mixin/_list.pug
 
 ```html
 <!-- index.html -->
-```
 <!DOCTYPE html>
 <html>
 <head>
@@ -474,7 +473,6 @@ include mixin/_list.pug
 
 ```html
 <!-- list.html -->
-```
 <!DOCTYPE html>
 <html>
 <head>
